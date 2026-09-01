@@ -1,0 +1,29 @@
+{
+  "zone": "UTC",
+  "total": {
+    "meetings": 4,
+    "scheduled_s": 14400,
+    "busy_s": 13500,
+    "overlap_s": 900,
+    "peak": 2
+  },
+  "days": {
+    "2025-04-21": {
+      "meetings": 3,
+      "scheduled_s": 8100,
+      "busy_s": 7200,
+      "overlap_s": 900,
+      "peak": 2
+    },
+    "2025-04-22": {
+      "meetings": 2,
+      "scheduled_s": 6300,
+      "busy_s": 6300,
+      "overlap_s": 0,
+      "peak": 1
+    }
+  },
+  "skipped": {
+    "all_day": 1
+  }
+}
